@@ -1,0 +1,17 @@
+# Build
+build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+*.aab
+# IDE
+.idea/
+*.iml
+.DS_Store
+# Privates / Schlüssel
+private-flavor.properties
+github-signing.properties
+signing/
+*.jks
+*.keystore
